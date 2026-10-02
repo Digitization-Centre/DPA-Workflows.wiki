@@ -3,8 +3,6 @@
 Getting Started <br>
 Quality Control - Files <br>
 Quality Control - Metadata <br>
-OpenRefine <br>
-Archivematica Ingest Documentation <br> 
 Splitting Into Packages <br>
 Ingest <br>
 </details>
