@@ -1,5 +1,5 @@
 <details>
-<summary>Legacy Projects Workflow</summary>
+<summary><a href="https://github.com/Digitization-Centre/DPA-Workflows/wiki/Legacy-Workflow">Legacy Projects Workflow</a></summary>
 Getting Started <br>
 Project Tracking Documentation <br>
 Quality Control - Files <br>
