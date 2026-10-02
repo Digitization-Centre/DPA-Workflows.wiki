@@ -1,0 +1,3 @@
+# Detailed workflow diagram
+The diagram below shows three phases of a project: digitization, digital preservation, and Digital Collections and Archivematica integration. Although the Digital Preservation Assistant is only responsible for completing the work in the digital preservation phase, they are also tasked with ensuring prior digitization work meets quality assurance standards and subsequent automated integrations between Open Collections and Archivematica are completed correctly. 
+<img width="100%" alt="Detailed_Legacy_Workflow_Diagram" src="https://github.com/user-attachments/assets/106fcf25-a412-4b7a-b7de-1b9807a28160" />
