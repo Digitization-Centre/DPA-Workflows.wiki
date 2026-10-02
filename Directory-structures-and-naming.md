@@ -36,7 +36,7 @@ Collection
 Below are some important points shown demonstrated by the example above. 
 * The submission documentation should only be included in the first package. This is because the documentation likely pertains to the entire collection, not just the subset of objects in individual packages. There is no need to submit the same files multiple times.
 * The metadata.csv file should only include the objects in this package and not any of the other objects. In this example, the file in Package_1 would only list the metadata objects ID_001 and ID_002 and nothing for ID_003 etc. 
-* Within the "edited" and "unedited" directories, everything should either be in a folder (see Package_1) or single files. There should not be a mix of folders and files at the same level. See the page on simple and complex objects for more information on matching digital representations to intellectual entities. 
+* Within the "edited" and "unedited" directories, everything should either be in a folder (see Package_1) or single files. There should not be a mix of folders and files at the same level. [See the page on simple and complex objects](https://github.com/Digitization-Centre/DPA-Workflows/wiki/Simple-vs.-compound-objects) for more information on matching digital representations to intellectual entities. 
 * Folders within the "edited" and "unedited" directories must be labeled with the digital identifiers of the entity they correspond to (ex. ID_001)
 
 ## Mandatory structure and naming
