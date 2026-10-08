@@ -17,7 +17,7 @@ A compound object has multiple files that correspond to one row of metadata (or 
 
 # Examples
 
-| Intellectual entity description | Hypothetical files | Simple or compound | Rationale |
+| Intellectual entity description | Hypothetical edited files | Simple or compound | Rationale |
 | --- | --- | --- | --- |
 | A photograph | UL_8765.tif | Simple | There is one file that alone represents the intellectual entity |
 | A photograph with annotations on the back | UL_8765_001.tif ; UL_8765_002.tif | Compound | There are two files, presumably one showing the actual photograph (front) and the other showing the annotations (back) | 
