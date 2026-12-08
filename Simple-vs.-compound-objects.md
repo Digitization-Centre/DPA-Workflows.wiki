@@ -11,9 +11,17 @@ Note that an intellectual entity can sometimes be broken down into smaller intel
 
 A simple object has one file that corresponds to one intellectual entity (and most importantly one row of metadata). 
 
+For example, think of a photograph on your cell phone of your pet. If we were to upload this to Open Collections, the item might be called "Photograph of fluffy" and there would be one file associated with this description. We may upload a dozen photographs of your pet, but we describe at the item level so each photo would have a different description and one file/photo would match one row of metadata in our spreadsheet.
+
+[Here is an example in Open Collections](https://dx.doi.org/10.14288/1.0217017)
+
 # Compound objects
 
 A compound object has multiple files that correspond to one row of metadata (or one metadata record).
+
+For example, when we digitize books we scan every individual page and end up with many files. We'll describe the book and upload it to Open Collections as a whole and there may be hundreds of files (each representing a page) that make up this book.
+
+[Here is an example in Open Collections](https://dx.doi.org/10.14288/1.0421801)
 
 # Examples
 
