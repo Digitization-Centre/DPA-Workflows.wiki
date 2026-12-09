@@ -8,13 +8,13 @@ Below is the mandatory structure and folder names for digitized collections. Any
 [Human-readable name for the collection you are working on]
 ├─ objects
 │   ├─ edited
-│   │   ├─ [digital identifier]_001
-│   │   ├─ [digital identifier]_002
-│   │   └─ [digital identifier]_003
+│   │   ├─ [digital_identifier_001]
+│   │   ├─ [digital_identifier_002]
+│   │   └─ [digital_identifier_003]
 │   └─ unedited
-│       ├─ [digital identifier]_001
-│       ├─ [digital identifier]_002
-│       └─ [digital identifier]_003
+│       ├─ [digital_identifier_001]
+│       ├─ [digital_identifier_002]
+│       └─ [digital_identifier_003]
 └─ metadata
    └─ [everything else, not digital objects]
 
@@ -24,16 +24,16 @@ Files may or may not be arranged following this structure prior to the Digital P
 ```
 Collection
 └─ objects
-   ├─ [digital identifier]_001
+   ├─ [digital_identifier_001]
    │   ├─ edited
-   │   │   └─ [digital identifier]_001.tif
+   │   │   └─ [digital_identifier_001].tif
    │   └─ unedited
-   │       └─ [digital identifier]_001.tif
-   └─ [digital identifier]_002
+   │       └─ [digital_identifier_001].tif
+   └─ [digital_identifier_002]
        ├─ edited
-       │   └─ [digital identifier]_002.tif
+       │   └─ [digital_identifier_002].tif
        └─ unedited
-           └─ [digital identifier]_002.tif
+           └─ [digital_identifier_002].tif
 ```
 The DPA will need to re-arrange these files into the prior directory structure as part of their work and should replace the local copy with the properly arranged version when complete.
 
@@ -46,13 +46,13 @@ Below is the mandatory structure and folder names for packages. Anything that is
 [Human-readable name for the collection you are working on]
 ├─ objects
 │   ├─ edited
-│   │   ├─ [digital identifier]_001
-│   │   ├─ [digital identifier]_002
-│   │   └─ [digital identifier]_003
+│   │   ├─ [digital_identifier_001]
+│   │   ├─ [digital_identifier_002]
+│   │   └─ [digital_identifier_003]
 │   └─ unedited
-│       ├─ [digital identifier]_001
-│       ├─ [digital identifier]_002
-│       └─ [digital identifier]_003
+│       ├─ [digital_identifier_001]
+│       ├─ [digital_identifier_002]
+│       └─ [digital_identifier_003]
 └─ metadata
    ├─ submissionDocumentation
    └─ metadata.csv
